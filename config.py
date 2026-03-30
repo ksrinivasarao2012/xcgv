@@ -122,8 +122,8 @@ DEGRADATION = {
 
 # ── DATALOADER ────────────────────────────────────────────────────────────────
 TRAIN_VAL_SPLIT  = 0.8
-BATCH_SIZE       = 4               # low — no GPU
-NUM_WORKERS      = 0               # MUST be 0 on Windows (multiprocessing pickle issue)
+BATCH_SIZE       = 8               # Increased slightly for multi-core CPU
+NUM_WORKERS      = 10              # Optimized for your 10-core Linux setup
 
 # ── HEALTH MONITOR THRESHOLDS ─────────────────────────────────────────────────
 LIDAR_EXPECTED_POINTS     = 60_000     # reduced from 70k — accounts for lower PPS
